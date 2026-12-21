@@ -1,1 +1,8 @@
-{"version":"0.1.0-beta.17.1","runtimeIdentifier":"win-x64","packageUri":"https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.17.1/TRISTAR-ERP-Planner-0.1.0-beta.17.1-win-x64.zip","sha256":"3F011301928910DDA251D622A5C6EF6A891FB6179C77BC862F3ED4F61FCE5444","databaseContract":"tristar-erp-ppic-verification-2026-12-09","releaseNotes":"Beta 17.1 includes owner-accepted PO verification reversal, historical scheduling protections, weekly print revisions, Master Kualitas, and Gram/Meter maintenance. MON-01 and Production CSV corrections are excluded."}
+{
+    "version":  "0.1.0-beta.17.2",
+    "runtimeIdentifier":  "win-x64",
+    "packageUri":  "https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.17.2/TRISTAR-ERP-Planner-0.1.0-beta.17.2-win-x64.zip",
+    "sha256":  "3ECDE0E7639CC17E183AC8A9C679AEAFC7AA530FE91798973D486EC0160AC2A8",
+    "databaseContract":  "tristar-erp-ppic-verification-2026-12-09",
+    "releaseNotes":  "Release candidate built from the Owner-accepted current working tree. Includes accepted scheduling, EXT/CTG selection, Gantt and weekly A3/F4 print changes. No database schema changes. Known notes: mixed working tree accepted by Owner; legacy WPF tests remain failing; locked date/shift UI state is not fully verified. Owner retains final UAT and rollout approval."
+}
