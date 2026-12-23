@@ -1,1 +1,8 @@
-{"version":"0.1.0-beta.17.3","runtimeIdentifier":"win-x64","packageUri":"https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.17.3/TRISTAR-ERP-Planner-0.1.0-beta.17.3-win-x64.zip","sha256":"BA70B3E42E32A960AD85A7E15B193AC73625CE8E23F568087290092C61A54B36","databaseContract":"tristar-erp-ppic-verification-2026-12-09","releaseNotes":"Owner UAT PASS. Beta 17.3 removes the administrative process-calendar readiness gate from scheduling Save while retaining actual slot-integrity validation. Windows x64 self-contained release. No database schema changes."}
+{
+    "version":  "0.1.0-beta.17.4",
+    "runtimeIdentifier":  "win-x64",
+    "packageUri":  "https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.17.4/TRISTAR-ERP-Planner-0.1.0-beta.17.4-win-x64.zip",
+    "sha256":  "153840D47B8A1CB5FCE91C351D850F71D182749949D3F55CB000DCD3F10EDE15",
+    "databaseContract":  "tristar-erp-ppic-verification-2026-12-09",
+    "releaseNotes":  "Cutting scheduling now places the successor after the queued predecessor finishes and applies the existing 30-minute changeover within the configured machine overtime. Restores the locked Section III weekly schedule print detail. No database schema changes."
+}
