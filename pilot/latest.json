@@ -1,8 +1,1 @@
-{
-    "version":  "0.1.0-beta.17.4",
-    "runtimeIdentifier":  "win-x64",
-    "packageUri":  "https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.17.4/TRISTAR-ERP-Planner-0.1.0-beta.17.4-win-x64.zip",
-    "sha256":  "153840D47B8A1CB5FCE91C351D850F71D182749949D3F55CB000DCD3F10EDE15",
-    "databaseContract":  "tristar-erp-ppic-verification-2026-12-09",
-    "releaseNotes":  "Cutting scheduling now places the successor after the queued predecessor finishes and applies the existing 30-minute changeover within the configured machine overtime. Restores the locked Section III weekly schedule print detail. No database schema changes."
-}
+{"version":"0.1.0-beta.18","runtimeIdentifier":"win-x64","packageUri":"https://github.com/narendrafajar/tristar-updates/releases/download/v0.1.0-beta.18/TRISTAR-ERP-Planner-0.1.0-beta.18-win-x64.zip","sha256":"CC4E81DCD63F288220AE72A4A0021696436095CC1C7B8FCABD63CB0EB6D9969F","databaseContract":"tristar-erp-ppic-verification-2026-12-09","releaseNotes":"Beta 18 consolidates process-scoped EXT and CTG scheduling and revision recovery; LEGACY-01; WO-01 A5; Extruder input improvements; downtime rescheduling with protected machine reservations and nullable unknown KG/Roll; Additional Machine allocation; holiday-aware productive-time calculations; weekly print and Purchase Order detail refinements. Preserves the existing database contract. No schema migration is included."}
